@@ -1,0 +1,20 @@
+Pinned #4871 files and baseline replay verified.
+Gradient, Laplacian and central Hessian polynomials verified.
+Checked 2401 ordered label patterns and 2449 scalar cases.
+Largest number of routes for one and two fundamental inputs: 1 2
+Finite positive part: 58646462010735549027643/49337031925067536906353377280000000000000000
+Absolute tail bound: 12905033430491211753/145042785690439355468750000000
+Negative control at 0.4520 fails as expected.
+Lower bound from the written argument: u > 0.4519 for L >= 16.
+All eight score bounds and derivative signs verified.
+Largest auxiliary cost for 2 free links = 2050812197/1250000000
+Largest auxiliary cost for 3 free links = 2655992609/2250000000
+Largest auxiliary cost for 4 free links = 2208746057/2500000000
+D cost <= 517118787/500000000 contraction <= 74799/100000
+T cost <= 208476471/200000000 contraction <= 37443/50000
+Marginal cost <= 779877541/1000000000 < 7799/10000
+Signed integral times 10^24 in (-7687830539907405, -7687828171431616)
+At 0.6769 the integral is positive as expected.
+Upper certificate passed at 0.6770.
+PASS. Periodic limit interval [0.4519, 0.6770], width 0.2251.
+Improvement relative to #4871: 0.0046. Target 0.001 remains open.

@@ -1,5 +1,7 @@
 # PC-141 · Two-sided plaquette bounds in four-dimensional SU(3)
 
+**Update · 22 December 2026.** The [follow-up proof and checks](followup/README.md) narrow the periodic interval to **[0.4519, 0.6770]**. The original argument follows below. Its [pinned v1 files](https://github.com/Greyyy-HJC/PC-141-C11/tree/654809f37c8df14af1dd643b820f9987804a46cb) remain available.
+
 **Partial result for [YM-C11](https://openrsi.foundation/openrsi-physics/#yang-mills/YM-C11)** · [Proof in PDF](plaquette.pdf) · [Recorded checks](check_output.txt) · [Research log](log.md)
 
 Use periodic hypercubes, normalized Haar measure, one copy of each unoriented elementary square, and density proportional to $\exp(2\sum_p\operatorname{Re}\operatorname{Tr}U_p)$. The defining representation is used throughout. At this coupling ($b=2$, $\beta_W=6$) our proposed bound for all integer sides $L\ge16$ is

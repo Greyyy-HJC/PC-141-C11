@@ -1,0 +1,28 @@
+1. Polynomial score tests and local geometry
+All eight score bounds and derivative signs verified.
+Largest local cost for 2 free links: 40417/20000 <= 2021/1000
+Largest local cost for 3 free links: 62017/45000 <= 69/50
+Largest local cost for 4 free links: 32817/32000 <= 513/500
+Focus, 20 neighbours, all frames and face counts verified.
+Neighbour cost: 13527293093117/12500000000000 <= 1083/1000 giving contraction 7531/10000
+Marginal cost: 15539595673/19531250000 <= 7957/10000
+
+2. Transfer estimates and cubic character certificate
+Gradient, Laplacian and central Hessian polynomials verified.
+Convolution ratios, column norms and sector allocation verified.
+Bound u > 4493/10000, with kappa = 17/3, ell = 4/25
+  Finite positive mass = 21937912296779041193203/13320998619768234964715411865600000000000000
+  Tail bound = 245426101595469/2960056850825292968750000
+  Negative control at target + 0.0001 fails as expected.
+Bound u > 9/20, with kappa = 18751/3750, ell = 9/50
+  Finite positive mass = 4200724733154398991389/3700277394380065267976503296000000000000000
+  Tail bound = 4654439923468347/55785686804015136718750000
+  Negative control at target + 0.0001 fails as expected.
+
+3. Folded eigenangle comparison
+Signed integral times 10^24 enclosed in (-10999395347193740, -10999392978717951)
+Negative control at 0.6796 gives a positive integral as expected.
+
+PASS. Finite checks for the written argument agree.
+Interval for periodic limits: [0.4500, 0.6797]. Width 0.2297.
+The requested width 0.001 remains open.
