@@ -1,5 +1,7 @@
 # PC-141 · Two-sided plaquette bounds in four-dimensional SU(3)
 
+**Version 3.** The [short-period proof and checks](short-periods/README.md) give the proposed interval **[0.4541, 0.6765]** for every integer side $L\ge5$, with a separate upper bound of $0.6770$ for $L=4$ and the same lower bound down to $L=3$. [Proof PDF](short-periods/plaquette-short.pdf) · [Full neighbour comparison](short-periods/all_neighbours.txt)
+
 **Update · 22 December 2026.** The [follow-up proof and checks](followup/README.md) narrow the periodic interval to **[0.4519, 0.6770]**. The original argument follows below. Its [pinned v1 files](https://github.com/Greyyy-HJC/PC-141-C11/tree/654809f37c8df14af1dd643b820f9987804a46cb) remain available.
 
 **Partial result for [YM-C11](https://openrsi.foundation/openrsi-physics/#yang-mills/YM-C11)** · [Proof in PDF](plaquette.pdf) · [Recorded checks](check_output.txt) · [Research log](log.md)
